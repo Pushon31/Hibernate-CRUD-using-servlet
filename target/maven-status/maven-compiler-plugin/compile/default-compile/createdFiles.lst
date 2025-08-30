@@ -1,0 +1,6 @@
+com\samstheboss\newhibernate\resources\JakartaEE10Resource.class
+com\samstheboss\newhibernate\entity\Student.class
+com\samstheboss\newhibernate\HibernateUtil\HibernateUtil.class
+com\samstheboss\newhibernate\Dao\StudentDao.class
+com\samstheboss\newhibernate\JakartaRestConfiguration.class
+com\samstheboss\newhibernate\servlet\StudentServlet.class
